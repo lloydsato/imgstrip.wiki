@@ -1,5 +1,3 @@
-# imgstrip wiki
-
 Dec 16, 2026 · @Lloyd Sato
 
 imgstrip removes metadata and hidden data from images. It rebuilds each file from its decoded pixels, checks the result, and writes nothing if a check fails.
